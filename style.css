@@ -1,0 +1,78 @@
+/* Tùy chỉnh font chữ cho toàn bộ trang */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Tùy chỉnh thanh cuộn cho đẹp hơn (cho trình duyệt Webkit) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c5c5c5;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Định dạng cho các mục điều hướng ở sidebar */
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    color: #4b5563; /* text-gray-600 */
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #f3f4f6; /* bg-gray-100 */
+    color: #1f2937; /* text-gray-800 */
+}
+
+/* Class 'active' sẽ được thêm bằng JavaScript khi một mục được chọn */
+.nav-link.active {
+    background-color: #eff6ff; /* bg-blue-50 */
+    color: #2563eb; /* text-blue-600 */
+    font-weight: 600;
+}
+
+/* Canh lề cho icon và chữ trong link điều hướng */
+.nav-link svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+}
+
+/* Thêm hiệu ứng fade-in mượt mà cho nội dung */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Hiệu ứng loading đơn giản */
+.loader {
+    border: 4px solid #f3f3f3; /* Light grey */
+    border-top: 4px solid #3b82f6; /* Blue */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
